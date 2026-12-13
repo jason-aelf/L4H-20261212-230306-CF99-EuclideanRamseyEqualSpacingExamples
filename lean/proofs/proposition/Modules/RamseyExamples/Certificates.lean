@@ -2,8 +2,6 @@ import RamseyExamples.Certificate
 
 namespace RamseyExamples
 
-set_option maxRecDepth 20000
-set_option maxHeartbeats 2000000
 
 private theorem redThree0 : Check 29 7 3 22 0 = true := by
   decide +kernel
